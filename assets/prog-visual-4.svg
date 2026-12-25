@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 468" fill="none">
+  <defs>
+    <filter id="tsShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#171614" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="tsRail" x1="36" y1="26" x2="36" y2="442" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d94426"/>
+      <stop offset="50%" stop-color="#171614"/>
+      <stop offset="100%" stop-color="#1e4235"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Vertical Architecture Step Rail -->
+  <line x1="36" y1="36" x2="36" y2="432" stroke="url(#tsRail)" stroke-width="2.5" stroke-dasharray="4 4" opacity="0.45"/>
+
+  <g filter="url(#tsShadow)">
+    <!-- 01: UI / UX & Web -->
+    <circle cx="36" cy="38" r="6" fill="#d94426"/>
+    <rect x="56" y="14" width="356" height="48" rx="14" fill="#faf8f4" stroke="#171614" stroke-opacity="0.12" stroke-width="1.2"/>
+    <text x="74" y="34" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#d94426">01 // INTERFACE</text>
+    <text x="74" y="51" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#171614">UI / UX &amp; Responsive Web</text>
+    <rect x="334" y="26" width="64" height="24" rx="8" fill="#f3f0e9"/>
+    <text x="366" y="42" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#171614">HTML/CSS</text>
+
+    <!-- 02: Mobile & Vibe Coding -->
+    <circle cx="36" cy="102" r="6" fill="#d94426"/>
+    <rect x="64" y="78" width="356" height="48" rx="14" fill="#171614"/>
+    <text x="82" y="98" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#ec5d3f">02 // MOBILE &amp; AI</text>
+    <text x="82" y="115" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#faf8f4">Vibe Coding &amp; Mobile Apps</text>
+    <rect x="338" y="90" width="68" height="24" rx="8" fill="#d94426"/>
+    <text x="372" y="106" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#faf8f4">Mizan 360</text>
+
+    <!-- 03: Cloud & Auth -->
+    <circle cx="36" cy="166" r="6" fill="#4d4a43"/>
+    <rect x="56" y="142" width="356" height="48" rx="14" fill="#faf8f4" stroke="#171614" stroke-opacity="0.12" stroke-width="1.2"/>
+    <text x="74" y="162" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#726d63">03 // CLOUD &amp; DATA</text>
+    <text x="74" y="179" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#171614">Firebase Auth &amp; Cloud Sync</text>
+    <rect x="334" y="154" width="64" height="24" rx="8" fill="#f3f0e9"/>
+    <text x="366" y="170" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#4d4a43">APIs</text>
+
+    <!-- 04: Core C++ Logic -->
+    <circle cx="36" cy="230" r="6" fill="#d94426"/>
+    <rect x="64" y="206" width="356" height="48" rx="14" fill="#23211d"/>
+    <text x="82" y="226" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#ec5d3f">04 // CORE LOGIC</text>
+    <text x="82" y="243" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#faf8f4">C++ Algorithms &amp; POS Systems</text>
+    <rect x="348" y="218" width="58" height="24" rx="8" fill="#faf8f4" fill-opacity="0.12"/>
+    <text x="377" y="234" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600" fill="#ec5d3f">C++17</text>
+
+    <!-- 05: Smart Systems & IoT -->
+    <circle cx="36" cy="294" r="6" fill="#1e4235"/>
+    <rect x="56" y="270" width="356" height="48" rx="14" fill="#1e4235"/>
+    <text x="74" y="290" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#a8d5c2">05 // EMBEDDED IOT</text>
+    <text x="74" y="307" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#faf8f4">Smart Systems &amp; Sensors</text>
+    <rect x="334" y="282" width="64" height="24" rx="8" fill="#faf8f4" fill-opacity="0.14"/>
+    <text x="366" y="298" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#faf8f4">Arduino</text>
+
+    <!-- 06: Hardware & Cisco -->
+    <circle cx="36" cy="358" r="6" fill="#4d4a43"/>
+    <rect x="64" y="334" width="356" height="48" rx="14" fill="#faf8f4" stroke="#171614" stroke-opacity="0.12" stroke-width="1.2"/>
+    <text x="82" y="354" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#1e4235">06 // INFRASTRUCTURE</text>
+    <text x="82" y="371" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#171614">Hardware &amp; Diagnostics</text>
+    <rect x="342" y="346" width="64" height="24" rx="8" fill="#e8e3d9"/>
+    <text x="374" y="362" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#1e4235">Cisco</text>
+
+    <!-- 07: Git & Shipping -->
+    <circle cx="36" cy="422" r="6" fill="#171614"/>
+    <rect x="56" y="398" width="356" height="48" rx="14" fill="#171614"/>
+    <text x="74" y="418" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#938e82">07 // WORKFLOW &amp; SHIP</text>
+    <text x="74" y="435" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="14.5" fill="#faf8f4">Git Version Control &amp; Deploy</text>
+    <rect x="334" y="410" width="64" height="24" rx="8" fill="#faf8f4" fill-opacity="0.12"/>
+    <text x="366" y="426" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#faf8f4">GitHub</text>
+  </g>
+</svg>
